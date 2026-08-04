@@ -31,7 +31,7 @@ Stroku-Native is BrightScript on Roku's SceneGraph runtime. No web view, no fram
 </td>
 <td width="50%" valign="top">
 
-#### [OverwatchSegmentation](../../../OverwatchSegmentation)
+#### [RivalsOWSegmentation](../../../RivalsOWSegmentation)
 
 **Binary segmentation, start to finish.**
 
