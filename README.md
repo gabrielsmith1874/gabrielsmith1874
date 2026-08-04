@@ -6,15 +6,13 @@
 
 <br>
 
-I build software for Ontario's public health system during the week, and study Computer Science and Statistics at the University of Toronto around it. Evenings and weekends are for the projects below — the ones I ship for myself, at the same bar I'd hold work to.
-
-The through-line: **things that run on real hardware, under real constraints.** Embedded TV runtimes, GPU inference budgets, and the unglamorous engineering that makes both feel instant.
+Software developer at Ontario's Ministry of Health, and a CS + Stats student at UofT. The stuff below is what I work on outside of both.
 
 <br>
 
 ---
 
-### Selected work
+### Projects
 
 <table>
 <tr>
@@ -22,24 +20,24 @@ The through-line: **things that run on real hardware, under real constraints.** 
 
 #### 📺 &nbsp;[Stroku](../../../Stroku)
 
-**A media streaming ecosystem spanning Android and Roku.**
+**Streaming between Android and Roku.**
 
-Three pieces that have to agree with each other: **StreamBridge**, the Android sender; **StreamCast-Receiver**, the Roku side that takes what it's handed; and **Stroku-Native**, a full standalone Roku client for Stremio — link-code auth, library sync, season and episode navigation, user-supplied add-on manifests, direct HTTP(S) playback, subtitle track selection.
+Three parts: **StreamBridge** (Android sender), **StreamCast-Receiver** (Roku receiver), and **Stroku-Native**, a standalone Roku client for Stremio — link-code login, library sync, seasons and episodes, add-ons you point at yourself via manifest URL, direct HTTP(S) playback, subtitle tracks.
 
-Stroku-Native is written in BrightScript against Roku's SceneGraph runtime. No web view, no framework, no escape hatch. That's the interesting part: a Roku box has roughly the CPU of a decade-old phone, a remote with eight buttons, and a viewer sitting ten feet away. Every design decision falls out of those three facts.
+Stroku-Native is BrightScript on Roku's SceneGraph runtime. No web view, no framework. A Roku box is slow, the remote has eight buttons, and you're sitting across the room from it — most of the UI decisions come straight out of that.
 
-`BrightScript` · `SceneGraph` · `Kotlin` · `Node.js` tooling
+`BrightScript` · `SceneGraph` · `Kotlin` · `Node.js`
 
 </td>
 <td width="50%" valign="top">
 
 #### 🎯 &nbsp;[OverwatchSegmentation](../../../OverwatchSegmentation)
 
-**An end-to-end binary segmentation pipeline, built for speed.**
+**Binary segmentation, start to finish.**
 
-EfficientNet-UNet models trained on a deliberately brutal dataset — roughly **0.45% positive pixels** — using Dice/BCE and focal losses to survive the imbalance. Full loop: tiling and preprocessing, hyperparameter sweeps with a leaderboard, PyTorch → ONNX → TensorRT export, then inference that feeds an auto-labeling and manual-refinement workflow.
+EfficientNet-UNet, trained on a dataset that's about **0.45% positive pixels** — Dice/BCE and focal losses to deal with the imbalance. Covers the whole loop: tiling and preprocessing, hyperparameter sweeps with a leaderboard, PyTorch → ONNX → TensorRT export, then inference that auto-labels new images so I only have to fix the bad ones by hand.
 
-Lands at **~0.91 Dice** on the B5 backbone; the Lite0 variant runs a 384×384 tile in **~5 ms**, which is the whole point.
+**~0.91 Dice** on the B5 backbone. Lite0 does a 384×384 tile in **~5 ms**, which is what I actually wanted.
 
 `PyTorch` · `segmentation-models-pytorch` · `timm` · `ONNX` · `TensorRT`
 
@@ -51,25 +49,25 @@ Lands at **~0.91 Dice** on the B5 backbone; the Lite0 variant runs a 384×384 ti
 
 ---
 
-### The rest of it
+### Everything else
 
-Most of what I write doesn't need an audience. [**misc**](../../../misc) is the honest archive — prototypes, one-week obsessions, and things I built purely to find out whether they'd work: computer-vision experiments, roguelike prototypes, scrapers, small desktop tools. No polish promised, nothing maintained. It's there because the failed attempts are usually where the learning lives.
+[**misc**](../../../misc) is where the small stuff lives — half-finished roguelikes, a voxel thing, old portfolio sites, random tools. Not maintained, mostly not finished. Up there in case any of it is useful.
 
 <br>
 
-### Toolkit
+### Stuff I use
 
 <table>
-<tr><td><b>Daily</b></td><td>Python · TypeScript · C# · Kotlin</td></tr>
+<tr><td><b>Most</b></td><td>Python · TypeScript · C# · Kotlin</td></tr>
 <tr><td><b>ML / CV</b></td><td>PyTorch · NumPy · ONNX Runtime · TensorRT</td></tr>
 <tr><td><b>Platforms</b></td><td>Roku / BrightScript · Android · .NET · Node.js</td></tr>
-<tr><td><b>Also</b></td><td>Java · GDScript · C++ — whatever the problem turns out to want</td></tr>
+<tr><td><b>Occasionally</b></td><td>Java · GDScript · C++</td></tr>
 </table>
 
 <br>
 
 ---
 
-<sub>📍 Toronto / Mississauga, Ontario &nbsp;·&nbsp; Open to conversations about ML systems, embedded and TV platforms, and anything in health tech. &nbsp;·&nbsp; ✉️ [gabrielsmith1874@gmail.com](mailto:gabrielsmith1874@gmail.com)</sub>
+<sub>📍 Mississauga, ON &nbsp;·&nbsp; ✉️ [gabrielsmith1874@gmail.com](mailto:gabrielsmith1874@gmail.com)</sub>
 
-<sub>Opinions and code here are my own and do not represent the Ontario Ministry of Health.</sub>
+<sub>Anything here is my own and isn't connected to the Ministry of Health.</sub>

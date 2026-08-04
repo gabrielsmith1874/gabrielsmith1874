@@ -42,7 +42,7 @@
     <text x="64" y="96" font-size="15" font-weight="600" letter-spacing="4.5" fill="#E8A33D">SOFTWARE DEVELOPER</text>
     <text x="64" y="182" font-size="76" font-weight="700" letter-spacing="-2.5" fill="#f0f6fc">Gabriel Smith</text>
     <rect x="66" y="203" width="380" height="6" rx="3" fill="url(#rule)"/>
-    <text x="64" y="252" font-size="23" font-weight="400" fill="#c9d1d9">Ontario Ministry of Health by day.</text>
-    <text x="64" y="286" font-size="23" font-weight="400" fill="#c9d1d9">Computer Science + Statistics at <tspan font-weight="600" fill="#f0f6fc">UofT</tspan> the rest of it.</text>
+    <text x="64" y="252" font-size="23" font-weight="400" fill="#c9d1d9">Ontario Ministry of Health.</text>
+    <text x="64" y="286" font-size="23" font-weight="400" fill="#c9d1d9">CS + Statistics at <tspan font-weight="600" fill="#f0f6fc">UofT</tspan>.</text>
   </g>
 </svg>
