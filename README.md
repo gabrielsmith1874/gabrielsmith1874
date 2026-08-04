@@ -1,57 +1,75 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img alt="Gabriel Smith — Software Developer at the Ontario Ministry of Health, CS + Statistics at UofT" src="assets/banner-light.svg" width="100%">
+</picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6E56CF,100:0EA5E9&height=180&section=header&text=Gabriel%20Smith&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Student%20developer%20%7C%20Roku%20%7C%20Android%20%7C%20Web&descSize=16&descAlignY=60" alt="Gabriel Smith" />
+<br>
 
-### Building useful things across screens, platforms, and ideas
+I build software for Ontario's public health system during the week, and study Computer Science and Statistics at the University of Toronto around it. Evenings and weekends are for the projects below — the ones I ship for myself, at the same bar I'd hold work to.
 
-[![Profile views](https://komarev.com/ghpvc/?username=gabrielsmith1874&color=6E56CF&style=flat-square)](https://github.com/gabrielsmith1874)
-[![University of Toronto](https://img.shields.io/badge/University%20of%20Toronto-student-0EA5E9?style=flat-square)](https://www.utoronto.ca/)
+The through-line: **things that run on real hardware, under real constraints.** Embedded TV runtimes, GPU inference budgets, and the unglamorous engineering that makes both feel instant.
 
-</div>
+<br>
 
-## Hi, I'm Gabriel
+---
 
-I'm a student developer at the University of Toronto, based in Mississauga. I enjoy taking an idea from a rough prototype to something people can actually use - especially cross-device media experiences, web products, and small experiments that teach me something new.
+### Selected work
 
-## What I'm working on
+<table>
+<tr>
+<td width="50%" valign="top">
 
-I'm currently building **[Stroku](https://github.com/gabrielsmith1874/Stroku)**, a connected media stack across Android and Roku:
+#### 📺 &nbsp;[Stroku](../../../Stroku)
 
-- **`StreamBridge/`** - the Android sender application.
-- **`StreamCast-Receiver/`** - the Roku receiver application.
+**A media streaming ecosystem spanning Android and Roku.**
 
-## Selected projects
+Three pieces that have to agree with each other: **StreamBridge**, the Android sender; **StreamCast-Receiver**, the Roku side that takes what it's handed; and **Stroku-Native**, a full standalone Roku client for Stremio — link-code auth, library sync, season and episode navigation, user-supplied add-on manifests, direct HTTP(S) playback, subtitle track selection.
 
-| Project | What it is | Built with |
-| --- | --- | --- |
-| **[Stroku - StreamCast-Receiver](https://github.com/gabrielsmith1874/Stroku/tree/main/StreamCast-Receiver)** | A Roku receiver for StreamBridge streams | BrightScript |
-| **[Stroku - StreamBridge](https://github.com/gabrielsmith1874/Stroku/tree/main/StreamBridge)** | Android-to-Roku stream redirection | Kotlin |
-| **[FlyNext](https://github.com/gabrielsmith1874/FlyNext)** | Flight and hotel booking experience | TypeScript |
-| **[My-Projects](https://github.com/gabrielsmith1874/My-Projects)** | A collection of projects and experiments | Python |
+Stroku-Native is written in BrightScript against Roku's SceneGraph runtime. No web view, no framework, no escape hatch. That's the interesting part: a Roku box has roughly the CPU of a decade-old phone, a remote with eight buttons, and a viewer sitting ten feet away. Every design decision falls out of those three facts.
 
-## Toolbox
+`BrightScript` · `SceneGraph` · `Kotlin` · `Node.js` tooling
 
-<p>
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=.net&logoColor=white" alt="C sharp" />
-  <img src="https://img.shields.io/badge/BrightScript-662D91?style=for-the-badge&logo=roku&logoColor=white" alt="BrightScript" />
-  <img src="https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white" alt="GDScript" />
-</p>
+</td>
+<td width="50%" valign="top">
 
-## GitHub at a glance
+#### 🎯 &nbsp;[OverwatchSegmentation](../../../OverwatchSegmentation)
 
-<div align="center">
+**An end-to-end binary segmentation pipeline, built for speed.**
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gabrielsmith1874&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&title_color=6E56CF&icon_color=0EA5E9&text_color=57606A" alt="Gabriel's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielsmith1874&layout=compact&hide_border=true&theme=transparent&title_color=6E56CF&text_color=57606A" alt="Gabriel's top languages" />
+EfficientNet-UNet models trained on a deliberately brutal dataset — roughly **0.45% positive pixels** — using Dice/BCE and focal losses to survive the imbalance. Full loop: tiling and preprocessing, hyperparameter sweeps with a leaderboard, PyTorch → ONNX → TensorRT export, then inference that feeds an auto-labeling and manual-refinement workflow.
 
-</div>
+Lands at **~0.91 Dice** on the B5 backbone; the Lite0 variant runs a 384×384 tile in **~5 ms**, which is the whole point.
 
-<div align="center">
+`PyTorch` · `segmentation-models-pytorch` · `timm` · `ONNX` · `TensorRT`
 
-### Let's build something interesting.
+</td>
+</tr>
+</table>
 
-</div>
+<br>
+
+---
+
+### The rest of it
+
+Most of what I write doesn't need an audience. [**misc**](../../../misc) is the honest archive — prototypes, one-week obsessions, and things I built purely to find out whether they'd work: computer-vision experiments, roguelike prototypes, scrapers, small desktop tools. No polish promised, nothing maintained. It's there because the failed attempts are usually where the learning lives.
+
+<br>
+
+### Toolkit
+
+<table>
+<tr><td><b>Daily</b></td><td>Python · TypeScript · C# · Kotlin</td></tr>
+<tr><td><b>ML / CV</b></td><td>PyTorch · NumPy · ONNX Runtime · TensorRT</td></tr>
+<tr><td><b>Platforms</b></td><td>Roku / BrightScript · Android · .NET · Node.js</td></tr>
+<tr><td><b>Also</b></td><td>Java · GDScript · C++ — whatever the problem turns out to want</td></tr>
+</table>
+
+<br>
+
+---
+
+<sub>📍 Toronto / Mississauga, Ontario &nbsp;·&nbsp; Open to conversations about ML systems, embedded and TV platforms, and anything in health tech. &nbsp;·&nbsp; ✉️ [gabrielsmith1874@gmail.com](mailto:gabrielsmith1874@gmail.com)</sub>
+
+<sub>Opinions and code here are my own and do not represent the Ontario Ministry of Health.</sub>
