@@ -1,0 +1,95 @@
+◆ DANIEL NIKITIN — NEUROSCIENCE
+← Back to publications
+NASSJ · 2026
+Mental Health in Degenerative Cervical Myelopathy: A Systematic Review and Meta-Analysis of Preoperative Burden and Assessment Gaps
+
+Plain-language summary, not the original paper. Read the disclaimer and citation ↓
+
+Over time, wear and tear in the neck can squeeze the spinal cord, and surgery relieves the pressure. Doctors track numbness, grip, and walking. This review asked a quieter question: how are people doing mentally, and does anyone actually measure it? It combined 44 studies covering 10,923 patients.
+
+Before surgery: starting below average
+
+Mental well-being scores before surgery sat below those of the general population. Drag the slider to see where scores land after surgery.
+
+general population average
+lower well-being
+higher well-being
+patients
+Before surgery
+After surgery
+Before surgery: patients sit about half a standard deviation below the population average (the paper reports -0.48).
+
+Illustration only. The paper reports the starting gap (0.48 standard deviations) and the improvement after surgery (0.39) separately, and this picture combines the two. The curves are idealised bells, not real patient data.
+
+After surgery: a modest lift
+
+The summary score rose by an average of 4.36 points on a scale where the general population averages 50. About 4 points is considered the smallest change patients would notice, so the result lands right on the line. A separate mood-only questionnaire score uses its own scale, where the general population averages 74.7, and patients started below that too.
+
+no change
+4 = noticeable
+0
+2
+4
+6
+8
+
+The blue band is where the true average probably sits (2.4 to 6.4 points). Results varied a lot from study to study.
+
+The real story: mental health is barely measured
+93%
+of studies used a general quality-of-life survey (SF-36 or SF-12) to capture mental health
+
+Only 2 of 44 studies used a questionnaire built to detect depression or anxiety. Pick a measure to light up how many studies used it.
+
+General quality-of-life score (41)
+Mood subscale (10)
+Depression or anxiety questionnaire (2)
+
+Each dot stands for one of the 44 studies. Some studies used more than one type, so the counts overlap. The general survey asks about overall well-being and daily life, not specifically depression or anxiety.
+
+How sure can we be?
+
+Not very, and we say so in the paper. Every main result was rated very low certainty on the standard GRADE scale. Hover a row for why.
+
+STARTING SCORE VS. POPULATION
+Overall score
+Certainty: very low
+STARTING SCORE VS. POPULATION
+Mood subscale
+Certainty: very low
+CHANGE AFTER SURGERY
+Overall score
+Certainty: very low
+CHANGE AFTER SURGERY
+Mood subscale
+Certainty: very low
+
+Studies disagreed widely with each other, and 10 of the 44 had a high or serious risk of bias. Nearly all were observational, so the improvement can't be credited to surgery alone: people may also improve through natural recovery, adapting to their condition, or relief from pain.
+
+So what does it mean?
+→
+
+The mental side of this condition is real. Before surgery, patients scored below population norms on well-being.
+
+→
+
+Scores tend to improve after surgery, modestly. About 4 points on average, right around the smallest change people notice.
+
+→
+
+We still don't know about depression and anxiety. Almost no study used tools made to measure them, so we call for validated questionnaires in future research.
+
+→
+
+This is a research recommendation, not a screening rule. We do not argue for routine screening of every patient on this evidence.
+
+About this breakdown
+Please note. Complex medical and scientific language is difficult to translate into everyday words. This breakdown simplifies the research, so it may be less accurate than the original paper and can leave out caveats and detail. If you want to cite this work or rely on it, please read the full paper.
+Original paper
+
+Oitment, C., Liu, K., Bermudez-Hiu, A., Bhangu, M. M., Solmi, M., Nikitin, D., Bhanot, K., Bruk, Y., Jiang, F., & Fehlings, M. G. (2026). Mental health in degenerative cervical myelopathy: A systematic review and meta-analysis of preoperative burden and assessment gaps. North American Spine Society Journal (NASSJ), 28, 100965. https://doi.org/10.1016/j.xnsj.2026.100965
+
+The paper is published by the journal, and the original article, figures, and tables belong to it. This page is an independent summary with its own wording and charts.
+
+Read the full paper → Copy citation
+© 2026 Daniel Nikitin

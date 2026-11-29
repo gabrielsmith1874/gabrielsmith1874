@@ -1,0 +1,124 @@
+◆ DANIEL NIKITIN — NEUROSCIENCE
+← Back to publications
+SPINE OPEN · 2026
+Early Postoperative Mortality and Morbidity Following Elective Spine Surgery in Patients Over 80 Years of Age
+
+Plain-language summary, not the original paper. Read the disclaimer and citation ↓
+
+Spine surgery gets riskier as we age — or does it? This review pooled data from 89,529 patients aged 80 and up across 12 studies to find out what actually happens after elective spine surgery in your 80s, 90s, and beyond.
+
+The headline number
+
+Across every study combined, short-term survival after elective spine surgery in patients 80+ was excellent.
+
+98%
+survived the first 30 days after surgery (95% CI: 94–99%)
+Survived 30 days
+Did not survive
+
+Hover any dot. Each represents 1 out of every 100 patients, based on the pooled estimate across all 12 studies.
+
+But complications are common
+
+Surviving isn't the same as sailing through recovery. Roughly 1 in 6 patients experienced some kind of complication — though how often studies actually reported the details varied a lot.
+
+16%
+ANY COMPLICATION
+10 studies reported this
+5%
+MAJOR COMPLICATION
+6 studies reported this
+10%
+MINOR COMPLICATION
+4 studies reported this
+
+"Major" means things like pneumonia, a heart attack, or a return to the ICU. "Minor" means things like a urinary tract infection or brief confusion. Hover a card for the raw numbers behind it — and note these three figures come from different, overlapping sets of studies, since fewer than half broke complications down by severity.
+
+Why the numbers swing so wildly
+
+One study reported a 4.9% complication rate. Another reported 63.6% — in the same age group, after the same kind of surgery. That spread is the real story here.
+
+avg
+Sanusi 2024
+4.9%
+Kuo 2022
+5.7%
+Vonck 2018
+6%
+Oichi 2019
+15.1%
+Wang 2015
+15.4%
+Yoshihara 2014
+16.3%
+Kramer 1988
+18.2%
+Stovell 2014
+24.6%
+Rychen 2019
+47.8%
+Mihailidis 2017
+63.6%
+
+Dashed line marks the pooled average (16%). The swing reflects differences in patient health, how hospitals define and log a "complication," and how carefully each study tracked its patients — not necessarily how risky surgery actually is.
+
+30-day survival, study by study
+
+Even the lowest-surviving study still kept 86.6% of patients alive past 30 days.
+
+avg
+Stovell 2014
+86.57%
+Shiban 2020
+88.46%
+Vonck 2018
+89.99%
+Sanusi 2024
+95.51%
+Rychen 2019
+97.1%
+Rajpal 2018
+97.89%
+Yoshihara 2014
+99.4%
+Oichi 2019
+99.84%
+Kuo 2022
+100%
+Kramer 1988
+100%
+Mihailidis 2017
+100%
+Wang 2015
+100%
+
+Dashed line marks the pooled average (98%).
+
+So — is it safe?
+→
+
+Mostly, yes — short-term survival is excellent, and age past 80 alone isn't a reason to rule out surgery.
+
+→
+
+But plan for complications — about 1 in 6 patients has one, so recovery isn't always smooth even when survival is.
+
+→
+
+These are the healthiest 80-year-olds — most patients in these studies were relatively fit (ASA I–III) going in, so real-world risk for frailer patients is likely higher than these numbers suggest.
+
+→
+
+Frailty matters more than birthdays — comorbidities and physical reserve predict complications better than chronological age does.
+
+Read the full paper in Spine Open →
+About this breakdown
+Please note. Complex medical and scientific language is difficult to translate into everyday words. This breakdown simplifies the research, so it may be less accurate than the original paper and can leave out caveats and detail. If you want to cite this work or rely on it, please read the full paper.
+Original paper
+
+Nikitin, D., Bermudez-Hiu, A., Koziarz, F., Jiang, F., & Oitment, C. (2026). Early postoperative mortality and morbidity following elective spine surgery in patients over 80 years of age. Spine Open, 2(1). https://doi.org/10.1097/bn9.0000000000000044
+
+The paper is published by the journal, and the original article, figures, and tables belong to it. This page is an independent summary with its own wording and charts.
+
+Read the full paper → Copy citation
+© 2026 Daniel Nikitin

@@ -1,0 +1,860 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surgical Decision-Making in the Infected Thoracolumbar Spine: Managing Deep Surgical Site Infection After Instrumented Fusion — Daniel Nikitin</title>
+<meta name="description" content="Surgical Decision-Making in the Infected Thoracolumbar Spine: Managing Deep Surgical Site Infection After Instrumented Fusion — JAAOS Global Research &amp; Reviews · Accepted. An interactive, plain-language breakdown of the research.">
+<meta name="robots" content="index, follow">
+<script type="module" src="/posthog-init.js"></script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Daniel Nikitin">
+<meta property="og:title" content="Research Breakdown — Daniel Nikitin">
+<meta property="og:description" content="Interactive, plain-language breakdowns of Daniel Nikitin's published research.">
+<meta property="og:image" content="https://danielnikitin.ca/profile_picture.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,450;9..144,600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+  /* ============================================================
+     EDIT ME — when a paper's data is ready, find its slug in the
+     PAPERS object below and replace comingSoon:true with real
+     figure/graph markup (Chart.js, SVG, whatever fits the data).
+     ============================================================ */
+  :root{
+    --bg:#0A0B14; --surface:#12131F; --surface-2:#171827;
+    --line:rgba(237,234,227,0.09); --line-strong:rgba(237,234,227,0.16);
+    --text:#EDEAE3; --text-muted:#8D90A3; --text-faint:#5B5E70;
+    --signal:#E8A33D; --synapse:#7C8CFF;
+    --display:'Fraunces', serif; --body:'IBM Plex Sans', sans-serif; --mono:'JetBrains Mono', monospace;
+    --maxw: 880px;
+  }
+  *{ box-sizing:border-box; }
+  html{ overflow-x: hidden; }
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:var(--body); line-height:1.6; -webkit-font-smoothing:antialiased; overflow-x: hidden; }
+  #brain-canvas{ position:fixed; inset:0; width:100%; height:100%; z-index:0; pointer-events:none; }
+  a{ color:inherit; }
+  .wrap{ max-width:var(--maxw); margin:0 auto; padding:0 32px; }
+  h1,h2,h3{ font-family:var(--display); font-weight:450; margin:0; }
+
+  header{ position:sticky; top:0; z-index:50; backdrop-filter:blur(10px); background:rgba(10,11,20,0.72); border-bottom:1px solid var(--line); }
+  .nav-inner{ display:flex; align-items:center; justify-content:space-between; padding:18px 32px; max-width:1120px; margin:0 auto; }
+  .brand{ font-family:var(--mono); font-size:13px; letter-spacing:0.08em; color:var(--text-muted); text-decoration:none; }
+  .brand b{ color:var(--signal); font-weight:500; }
+  .back-link{ font-family:var(--mono); font-size:12.5px; letter-spacing:0.08em; color:var(--text-muted); text-decoration:none; display:flex; align-items:center; gap:8px; transition:color .2s ease; }
+  .back-link:hover{ color:var(--signal); }
+
+  @media (max-width: 640px){
+    .nav-inner{ flex-direction:column; align-items:center; gap:8px; padding:14px 16px; }
+    .brand{ font-size:11.5px; }
+    .brand-sub{ display:none; }
+    .back-link{ font-size:11px; }
+  }
+  @media (max-width: 860px){
+    .wrap{ padding: 0 22px; }
+    main{ padding: 80px 0 90px; }
+    .placeholder-chart{ padding: 44px 20px; }
+  }
+
+  main{ position:relative; z-index:1; padding:100px 0 120px; }
+
+  .status{ font-family:var(--mono); font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:var(--synapse); margin-bottom:22px; display:flex; align-items:center; gap:10px; }
+  .status::before{ content:""; width:26px; height:1px; background:var(--synapse); display:inline-block; }
+  h1{ font-size:clamp(30px, 4vw, 44px); line-height:1.15; max-width:22ch; }
+
+  .placeholder-chart{
+    margin-top:54px; border:1px dashed var(--line-strong); border-radius:16px;
+    padding:64px 32px; text-align:center; background:var(--surface);
+  }
+  .placeholder-chart svg{ width:64px; height:64px; opacity:0.45; margin-bottom:22px; }
+  .placeholder-chart h2{ font-size:22px; margin-bottom:10px; }
+  .placeholder-chart p{ color:var(--text-muted); font-size:14.5px; max-width:44ch; margin:0 auto; }
+
+  .not-found{ color:var(--text-muted); }
+  .not-found a{ color:var(--signal); text-decoration:underline; }
+
+  /* ---------- Paper breakdown ---------- */
+  .paper-sub{ color:var(--text-muted); font-size:15.5px; max-width:56ch; margin-top:18px; }
+  .viz-section{ margin-top:64px; padding-top:44px; border-top:1px solid var(--line); }
+  .viz-section h2{ font-size:24px; margin-bottom:10px; }
+  .viz-section .lede{ color:var(--text-muted); font-size:14.5px; max-width:58ch; margin:0 0 30px; }
+  .viz-note{ font-family:var(--mono); font-size:11.5px; color:var(--text-faint); margin-top:16px; max-width:60ch; }
+
+  /* headline stat */
+  .headline-stat{ display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; margin-bottom:28px; }
+  .headline-stat .big{ font-family:var(--display); font-size:clamp(52px,8vw,84px); color:var(--signal); line-height:1; }
+  .headline-stat .big-label{ font-size:15px; color:var(--text-muted); max-width:26ch; }
+
+  /* pictogram */
+  .pictogram-grid{ display:grid; grid-template-columns:repeat(10,1fr); gap:6px; max-width:420px; }
+  .pictogram-grid .dot{
+    width:100%; aspect-ratio:1/1; border-radius:50%; background:rgba(237,234,227,0.16);
+    cursor:pointer; transition:transform .15s ease, background .15s ease;
+  }
+  .pictogram-grid .dot.ok{ background:var(--signal); }
+  .pictogram-grid .dot.risk{ background:var(--synapse); }
+  .pictogram-grid .dot:hover{ transform:scale(1.35); }
+  .pictogram-legend{ display:flex; gap:22px; margin-top:18px; flex-wrap:wrap; }
+  .pictogram-legend span{ display:flex; align-items:center; gap:8px; font-family:var(--mono); font-size:12px; color:var(--text-muted); }
+  .pictogram-legend i{ width:10px; height:10px; border-radius:50%; display:inline-block; }
+
+  /* stat cards */
+  .statcards{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+  .statcard{ background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:22px; cursor:default; transition:border-color .2s ease, background .2s ease; }
+  .statcard:hover{ border-color:var(--line-strong); background:var(--surface-2); }
+  .statcard .num{ font-family:var(--display); font-size:34px; color:var(--text); }
+  .statcard .num span{ color:var(--synapse); }
+  .statcard .lbl{ font-family:var(--mono); font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:var(--text-muted); margin-top:6px; }
+  .statcard .track{ height:6px; border-radius:999px; background:rgba(237,234,227,0.1); margin-top:14px; overflow:hidden; }
+  .statcard .fill{ height:100%; border-radius:999px; background:var(--synapse); }
+  .statcard .sub{ font-size:11.5px; color:var(--text-faint); margin-top:10px; font-family:var(--mono); }
+
+  /* study bar chart */
+  .studychart{ position:relative; margin-top:8px; --chart-label-w:120px; --chart-val-w:52px; --chart-gap:12px; }
+  .studychart-row{ display:grid; grid-template-columns:var(--chart-label-w) 1fr var(--chart-val-w); align-items:center; gap:var(--chart-gap); padding:7px 0; }
+  .studychart-name{ font-family:var(--mono); font-size:11.5px; color:var(--text-muted); min-width:0; overflow-wrap:break-word; }
+  .studychart-track{ position:relative; height:16px; background:rgba(237,234,227,0.06); border-radius:4px; overflow:visible; }
+  .studychart-fill{ height:100%; border-radius:4px; background:var(--synapse); cursor:pointer; transition:background .15s ease, filter .15s ease; }
+  .studychart-fill:hover{ background:var(--signal); filter:brightness(1.1); }
+  .studychart-val{ font-family:var(--mono); font-size:11.5px; color:var(--text-faint); text-align:right; min-width:0; }
+  .studychart-avg{ position:absolute; top:-6px; bottom:-6px; width:0; border-left:1px dashed var(--signal); }
+  .studychart-avg-label{ position:absolute; top:-20px; font-family:var(--mono); font-size:10px; color:var(--signal); transform:translateX(-50%); white-space:nowrap; }
+  .studychart-track-wrap{ position:relative; min-width:0; }
+
+  /* tooltip */
+  #viz-tooltip{
+    position:fixed; pointer-events:none; z-index:200; background:var(--surface-2); border:1px solid var(--line-strong);
+    border-radius:8px; padding:8px 12px; font-family:var(--mono); font-size:11.5px; color:var(--text);
+    opacity:0; transition:opacity .12s ease; transform:translate(-50%,-120%); white-space:nowrap;
+  }
+  #viz-tooltip.show{ opacity:1; }
+
+  .takeaways{ display:flex; flex-direction:column; gap:14px; }
+  .takeaway{ display:flex; gap:14px; align-items:flex-start; }
+  .takeaway .mark{ font-family:var(--mono); color:var(--signal); font-size:13px; padding-top:2px; }
+  .takeaway p{ margin:0; color:var(--text-muted); font-size:14.5px; }
+  .takeaway p b{ color:var(--text); font-weight:500; }
+
+  .source-link{
+    display:inline-flex; align-items:center; gap:8px; margin-top:20px; text-decoration:none;
+    font-family:var(--mono); font-size:12.5px; color:var(--text); padding:10px 16px;
+    border:1px solid var(--line-strong); border-radius:999px; transition:border-color .2s ease, background .2s ease;
+  }
+  .source-link:hover{ border-color:var(--signal); background:rgba(232,163,61,0.08); }
+
+  @media (max-width: 640px){
+    .statcards{ grid-template-columns:1fr; }
+    .studychart{ --chart-label-w:84px; --chart-val-w:42px; --chart-gap:8px; }
+    .pictogram-grid{ max-width:100%; }
+    .machine-row{ grid-template-columns:1fr; }
+    .theory-cards{ grid-template-columns:1fr; }
+    .sim-machines{ grid-template-columns:1fr; }
+  }
+
+  /* ---------- Frequency-bias breakdown ---------- */
+  .machine-row{ display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:8px; }
+  .machine-card{
+    background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:22px;
+    cursor:pointer; text-align:center; transition:border-color .2s ease, background .2s ease, transform .15s ease;
+  }
+  .machine-card:hover{ border-color:var(--line-strong); background:var(--surface-2); transform:translateY(-2px); }
+  .machine-card.chosen{ border-color:var(--signal); background:rgba(232,163,61,0.08); }
+  .machine-card .m-icon{ font-size:32px; margin-bottom:10px; }
+  .machine-card .m-name{ font-family:var(--display); font-size:19px; margin-bottom:8px; }
+  .machine-card .m-stat{ font-family:var(--mono); font-size:12.5px; color:var(--text-muted); }
+  .machine-card .m-btn{
+    margin-top:16px; font-family:var(--mono); font-size:11.5px; letter-spacing:0.06em; text-transform:uppercase;
+    color:var(--signal); border:1px solid var(--line-strong); border-radius:999px; padding:8px 16px; display:inline-block;
+  }
+  .reveal-box{
+    margin-top:22px; background:var(--surface); border:1px solid var(--line-strong); border-radius:14px;
+    padding:22px 24px; font-size:14.5px; color:var(--text-muted); display:none;
+  }
+  .reveal-box.show{ display:block; animation:fadein .3s ease; }
+  .reveal-box b{ color:var(--text); }
+  @keyframes fadein{ from{ opacity:0; transform:translateY(6px); } to{ opacity:1; transform:none; } }
+
+  .theory-cards{ display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:8px; }
+  .theory-card{ background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:22px; }
+  .theory-card h3{ font-size:17px; margin-bottom:10px; }
+  .theory-card p{ color:var(--text-muted); font-size:13.5px; margin:0; }
+  .verdict{
+    display:inline-flex; align-items:center; gap:6px; font-family:var(--mono); font-size:11px; letter-spacing:0.06em;
+    text-transform:uppercase; color:#ff8fa3; border:1px solid rgba(255,143,163,0.35); background:rgba(255,143,163,0.08);
+    padding:4px 10px; border-radius:999px; margin-bottom:14px;
+  }
+
+  .compare-cards{ display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:8px; }
+  .compare-card{ background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:22px; position:relative; }
+  .compare-card .c-label{ font-family:var(--mono); font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:var(--text-muted); margin-bottom:10px; }
+  .compare-card .c-num{ font-family:var(--display); font-size:32px; color:var(--text); }
+  .compare-card .c-track{ position:relative; height:10px; border-radius:999px; background:rgba(237,234,227,0.08); margin-top:14px; }
+  .compare-card .c-fill{ height:100%; border-radius:999px; background:var(--synapse); }
+  .compare-card .c-true{ position:absolute; top:-4px; bottom:-4px; width:0; border-left:1px dashed var(--signal); }
+  .compare-card .c-true-label{ position:absolute; top:-18px; font-family:var(--mono); font-size:9.5px; color:var(--signal); transform:translateX(-50%); white-space:nowrap; }
+
+  .sim-machines{ display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:24px; }
+  .sim-machine{ background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:20px; }
+  .sim-machine .s-name{ font-family:var(--mono); font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:var(--text-muted); }
+  .sim-machine .s-record{ font-family:var(--mono); font-size:12px; color:var(--text-faint); margin-top:6px; }
+  .sim-machine .s-estimate{ font-family:var(--display); font-size:36px; color:var(--text); margin-top:10px; }
+  .sim-machine .s-track{ height:8px; border-radius:999px; background:rgba(237,234,227,0.08); margin-top:12px; overflow:hidden; }
+  .sim-machine .s-fill{ height:100%; border-radius:999px; background:var(--synapse); transition:width .4s ease; }
+  .sim-machine .s-certainty{ font-family:var(--mono); font-size:10.5px; color:var(--text-faint); margin-top:10px; }
+  .sim-machine .s-cbar{ height:5px; border-radius:999px; background:rgba(237,234,227,0.08); margin-top:5px; overflow:hidden; }
+  .sim-machine .s-cfill{ height:100%; border-radius:999px; background:var(--signal); transition:width .4s ease; }
+  .sim-controls{ display:flex; gap:12px; margin-top:20px; flex-wrap:wrap; align-items:center; }
+  .sim-btn{
+    font-family:var(--mono); font-size:12px; letter-spacing:0.05em; color:var(--bg); background:var(--signal);
+    border:none; border-radius:999px; padding:11px 20px; cursor:pointer; transition:filter .15s ease, transform .15s ease;
+  }
+  .sim-btn:hover{ filter:brightness(1.1); transform:translateY(-1px); }
+  .sim-btn.secondary{ background:transparent; color:var(--text-muted); border:1px solid var(--line-strong); }
+  .sim-reveal{ font-family:var(--mono); font-size:12px; color:var(--text-faint); }
+
+  footer{ position:relative; z-index:1; padding:40px 0 60px; text-align:center; font-family:var(--mono); font-size:11.5px; color:var(--text-faint); }
+
+  /* ---------- Notices, curves, ranges ---------- */
+  .notice-top{ font-family:var(--mono); font-size:12px; color:var(--text-muted); border-left:2px solid var(--signal); padding:4px 0 4px 14px; margin:22px 0 0; max-width:62ch; }
+  .notice-top a{ color:var(--signal); }
+  .notice{ background:var(--surface); border:1px solid var(--line-strong); border-radius:14px; padding:20px 22px; font-size:14px; color:var(--text-muted); margin-top:16px; max-width:70ch; }
+  .notice b{ color:var(--text); font-weight:500; }
+  .notice p{ margin:10px 0 0; } .notice .rights{ font-size:12.5px; color:var(--text-faint); }
+  .notice .sim-btn{ margin-left:10px; margin-top:20px; }
+  .curve-wrap{ background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:18px 18px 8px; }
+  .curve-wrap svg{ width:100%; height:auto; display:block; }
+  .curve-axis{ stroke:var(--line-strong); } .curve-txt{ font-family:var(--mono); font-size:11px; fill:var(--text-faint); }
+  .slider-row{ display:flex; align-items:center; gap:14px; margin-top:18px; font-family:var(--mono); font-size:12px; color:var(--text-muted); }
+  .slider-row input{ flex:1; accent-color:var(--signal); }
+  .readout{ margin-top:14px; font-size:14.5px; color:var(--text-muted); min-height:3em; }
+  .readout b{ color:var(--text); font-weight:500; }
+  .range-box{ position:relative; height:96px; margin:34px 6px 10px; }
+  .range-line{ position:absolute; left:0; right:0; top:46px; height:2px; background:var(--line-strong); }
+  .range-band{ position:absolute; top:38px; height:18px; border-radius:999px; opacity:0; transition:opacity .3s ease; }
+  .range-band.show{ opacity:1; }
+  .range-band.ci{ background:rgba(124,140,255,0.55); } .range-band.pi{ background:rgba(232,163,61,0.22); }
+  .range-tick{ position:absolute; top:26px; bottom:22px; border-left:1px dashed var(--text-faint); }
+  .range-tick span{ position:absolute; top:-18px; left:0; transform:translateX(-50%); font-family:var(--mono); font-size:10.5px; color:var(--text-muted); white-space:nowrap; }
+  .range-tick.mcid{ border-color:var(--signal); } .range-tick.mcid span{ color:var(--signal); }
+  .range-dot{ position:absolute; top:36px; width:22px; height:22px; margin-left:-11px; border-radius:50%; background:var(--signal); border:3px solid var(--bg); }
+  .range-scale{ position:absolute; left:0; right:0; bottom:0; display:flex; justify-content:space-between; font-family:var(--mono); font-size:10.5px; color:var(--text-faint); }
+  .toggle-row{ display:flex; gap:10px; flex-wrap:wrap; margin-top:10px; }
+  .sim-btn.on{ background:var(--signal); color:var(--bg); } .sim-btn.secondary.on{ background:rgba(232,163,61,0.14); color:var(--signal); border-color:var(--signal); }
+  .study-dots{ display:grid; grid-template-columns:repeat(11,1fr); gap:8px; max-width:440px; margin-top:22px; }
+  .study-dots i{ aspect-ratio:1/1; border-radius:50%; background:rgba(237,234,227,0.16); transition:background .25s ease, transform .25s ease; }
+  .study-dots i.hl{ background:var(--signal); transform:scale(1.08); }
+  .pips{ display:flex; gap:5px; margin-top:12px; } .pips i{ width:26px; height:8px; border-radius:3px; background:rgba(237,234,227,0.12); } .pips i.on{ background:var(--synapse); }
+  @media (max-width:640px){ .study-dots{ grid-template-columns:repeat(8,1fr); } .range-tick span{ font-size:9.5px; } }
+</style>
+<link rel="canonical" href="https://danielnikitin.ca/publication?paper=thoracolumbar-infection"></head>
+<body>
+
+<canvas id="brain-canvas" width="1440" height="900"></canvas>
+
+<header>
+  <div class="nav-inner">
+    <a href="/#home" class="brand">◆ <b>DANIEL NIKITIN</b><span class="brand-sub"> — NEUROSCIENCE</span></a>
+    <a href="/#publications" class="back-link">← Back to publications</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap" id="content">
+    <div class="status">JAAOS Global Research &amp; Reviews · Accepted</div>
+    <h1>Surgical Decision-Making in the Infected Thoracolumbar Spine: Managing Deep Surgical Site Infection After Instrumented Fusion</h1>
+    <div class="placeholder-chart">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 19V5M4 19h16M8 19v-6M12 19V9M16 19v-3"></path></svg>
+      <h2>Coming soon</h2>
+      <p>An interactive breakdown of this paper's data, charted and explained in plain language, is on the way.</p>
+    </div></div>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="year">2026</span> Daniel Nikitin</div>
+</footer>
+
+<script src="data.js"></script>
+<script>
+const params = new URLSearchParams(window.location.search);
+const slug = params.get('paper');
+const pub = PUBLICATIONS.find(p => p.slug === slug);
+const content = document.getElementById('content');
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* Renderers for finished breakdowns. To publish a new one: write a render function below,
+   add it here under the paper's slug, and set breakdown:'live' in data.js. */
+const RENDERERS = { 'fooled-by-frequency': () => renderFrequencyBias(), 'spine-mortality-80': () => renderSpineMortality(), 'dcm-mental-health': () => renderDcm() };
+const paper = pub ? { status: pub.crumb, title: pub.title } : null;
+
+if (!pub){
+  content.innerHTML = `<p class="not-found">Couldn't find that publication. <a href="/#publications">Back to publications →</a></p>`;
+} else {
+  document.title = `${pub.title} — Daniel Nikitin`;
+  document.querySelector('meta[name="description"]').setAttribute('content', `${pub.title} — ${pub.crumb}. An interactive, plain-language breakdown of the research.`);
+  const canonical = document.createElement('link');
+  canonical.rel = 'canonical'; canonical.href = `https://danielnikitin.ca/publication?paper=${slug}`;
+  document.head.appendChild(canonical);
+  if (pub.breakdown === 'live' && RENDERERS[slug]) { RENDERERS[slug](); addNotices(pub); }
+  else content.innerHTML = `
+    <div class="status">${paper.status}</div>
+    <h1>${paper.title}</h1>
+    <div class="placeholder-chart">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 19V5M4 19h16M8 19v-6M12 19V9M16 19v-3"/></svg>
+      <h2>Coming soon</h2>
+      <p>An interactive breakdown of this paper's data, charted and explained in plain language, is on the way.</p>
+    </div>`;
+}
+
+/* ============================================================
+   Custom interactive breakdown: "Early Postoperative Mortality
+   and Morbidity Following Elective Spine Surgery in Patients
+   Over 80" — pulled from the paper's pooled meta-analysis
+   figures (Tables 1, 4 & 5, Figure 2).
+   ============================================================ */
+/* ============================================================
+   Custom interactive breakdown: "Fooled by Frequency—or
+   Enlightened by It?" — built from the paper's own arcade-machine
+   analogy plus its real Experiment 1 & 2 findings (Figs 2, 3, 5).
+   ============================================================ */
+function renderFrequencyBias(){
+  content.innerHTML = `
+    <div class="status">${paper.status}</div>
+    <h1>${paper.title}</h1>
+    <p class="paper-sub">Ever trust the busier restaurant over the empty one next door, even when you have no idea if the food's actually better? That instinct has a name — and it turns out your brain might be smarter about it than psychologists gave it credit for.</p>
+
+    <div class="viz-section">
+      <h2>🎮 You're at the arcade</h2>
+      <p class="lede">You watch a friend play two machines before it's your turn. Which one do you pick?</p>
+      <div class="machine-row">
+        <div class="machine-card" id="machine-a">
+          <div class="m-icon">🕹️</div>
+          <div class="m-name">Machine A</div>
+          <div class="m-stat">Played 10 times · 8 wins</div>
+          <div class="m-btn">Play this one</div>
+        </div>
+        <div class="machine-card" id="machine-b">
+          <div class="m-icon">🕹️</div>
+          <div class="m-name">Machine B</div>
+          <div class="m-stat">Played 5 times · 4 wins</div>
+          <div class="m-btn">Play this one</div>
+        </div>
+      </div>
+      <div class="reveal-box" id="arcade-reveal"></div>
+    </div>
+
+    <div class="viz-section">
+      <h2>Most people pick the busier machine</h2>
+      <p class="lede">In real experiments with 173 university students, this exact setup was tested again and again. When one option was shown far more often than the other (70% of the time vs. 30%), a clear pattern emerged — even when both options had <b style="color:var(--text)">identical odds</b>.</p>
+      <div class="compare-cards">
+        <div class="compare-card">
+          <div class="c-label">Seen 70% of the time</div>
+          <div class="c-num">~75<span style="font-size:18px">%</span></div>
+          <div class="c-track"><div class="c-fill" style="width:75%; background:var(--signal);"></div></div>
+        </div>
+        <div class="compare-card">
+          <div class="c-label">Seen 50% of the time</div>
+          <div class="c-num">~50<span style="font-size:18px">%</span></div>
+          <div class="c-track"><div class="c-fill" style="width:50%; background:var(--synapse);"></div></div>
+        </div>
+      </div>
+      <p class="viz-note">Approximate share of participants who chose the more-often-seen option, even when both machines paid out at the exact same 80% rate. Sample it more, and it starts to feel like the safer bet — that's the "frequency bias."</p>
+    </div>
+
+    <div class="viz-section">
+      <h2>So... are we being fooled?</h2>
+      <p class="lede">We had two ideas for why this happens, and we put both on trial across two experiments.</p>
+      <div class="theory-cards">
+        <div class="theory-card">
+          <div class="verdict">✕ Not guilty</div>
+          <h3>Theory 1: "It looks better than it is"</h3>
+          <p>Maybe seeing an option more often makes it <i>seem</i> more rewarding than it really is — an illusion of quality. If true, people would guess win rates <b style="color:var(--text)">higher</b> than reality for the option they'd seen more.</p>
+        </div>
+        <div class="theory-card">
+          <div class="verdict">✕ Not guilty</div>
+          <h3>Theory 2: "It just feels more certain"</h3>
+          <p>Maybe seeing an option more often just makes people <i>feel</i> more confident in their guess — whether or not the guess is any better. If true, confidence ratings would be higher for the frequently-seen option.</p>
+        </div>
+      </div>
+      <p class="viz-note">Neither panned out. Across 16 different conditions and two full experiments, people never guessed a win rate above the true rate for anything — and their confidence barely budged no matter how often they'd seen an option.</p>
+    </div>
+
+    <div class="viz-section">
+      <h2>What was actually happening: better guesses</h2>
+      <p class="lede">Here's the real finding, using an option with an actual 80% win rate as the example.</p>
+      <div class="compare-cards" id="accuracy-chart"></div>
+      <p class="viz-note">Hover a bar. Watching an option more often didn't inflate people's guesses past reality — it just let them get <i>closer</i> to it. Seen rarely, people undersold a genuinely good option by nearly 20 points.</p>
+    </div>
+
+    <div class="viz-section">
+      <h2>🔄 The plot twist</h2>
+      <p class="lede">Then we flipped the setup: what if the option you'd seen more often was actually the <i>worse</i> one — a measly 20% win rate?</p>
+      <div class="compare-cards" id="reversal-chart"></div>
+      <p class="viz-note">The bias flipped right along with it. When the frequently-seen option was genuinely bad, people who'd watched it more were <i>less</i> likely to pick it — not more. That's the opposite of what "fooled by frequency" would predict.</p>
+    </div>
+
+    <div class="viz-section">
+      <h2>🎲 Try it yourself: watch the pattern emerge</h2>
+      <p class="lede">Two machines below secretly have the exact same odds. Every round, Machine A gets watched about 3x more than Machine B — just like the real experiment. Run a few rounds and watch what happens to your confidence in each one.</p>
+      <div class="sim-machines">
+        <div class="sim-machine">
+          <div class="s-name">Machine A · watched often</div>
+          <div class="s-record" id="sim-record-a">0 plays · 0 wins</div>
+          <div class="s-estimate" id="sim-estimate-a">—</div>
+          <div class="s-track"><div class="s-fill" id="sim-fill-a" style="width:0%"></div></div>
+          <div class="s-certainty">How sure you can be</div>
+          <div class="s-cbar"><div class="s-cfill" id="sim-cert-a" style="width:0%"></div></div>
+        </div>
+        <div class="sim-machine">
+          <div class="s-name">Machine B · watched rarely</div>
+          <div class="s-record" id="sim-record-b">0 plays · 0 wins</div>
+          <div class="s-estimate" id="sim-estimate-b">—</div>
+          <div class="s-track"><div class="s-fill" id="sim-fill-b" style="width:0%"></div></div>
+          <div class="s-certainty">How sure you can be</div>
+          <div class="s-cbar"><div class="s-cfill" id="sim-cert-b" style="width:0%"></div></div>
+        </div>
+      </div>
+      <div class="sim-controls">
+        <button class="sim-btn" id="sim-run">Watch 10 more rounds</button>
+        <button class="sim-btn secondary" id="sim-reset-btn">Reset</button>
+        <span class="sim-reveal" id="sim-reveal-text"></span>
+      </div>
+    </div>
+
+    <div class="viz-section">
+      <h2>So what's actually going on?</h2>
+      <div class="takeaways">
+        <div class="takeaway"><span class="mark">→</span><p><b>It's not a glitch — it's a shortcut.</b> The "frequency bias" isn't your brain being fooled. It's your brain correctly noticing it has more evidence about one option than the other.</p></div>
+        <div class="takeaway"><span class="mark">→</span><p><b>More sampling → better guesses, not bigger ones.</b> People's estimates got closer to the truth with more exposure — they never overshot it.</p></div>
+        <div class="takeaway"><span class="mark">→</span><p><b>This is why the familiar feels safe.</b> The restaurant you've been to ten times, the brand you've bought before, the doctor you've seen for years — you're not just comfortable, you genuinely have better data.</p></div>
+        <div class="takeaway"><span class="mark">→</span><p><b>But it only works if you've actually sampled enough.</b> Trusting something after one good experience isn't the same as trusting it after ten.</p></div>
+      </div>
+      <a class="source-link" href="https://osf.io/fe3jg" target="_blank" rel="noopener">
+        View materials & data on OSF →
+      </a>
+    </div>
+  `;
+
+  setupArcadeDemo();
+  buildAccuracyChart();
+  buildReversalChart();
+  setupSimulator();
+}
+
+function setupArcadeDemo(){
+  const reveal = document.getElementById('arcade-reveal');
+  const text = `Both machines actually have the <b>exact same 80% win rate</b> — Machine A just got played twice as often. In the real study, when one option was sampled about 70% of the time, participants picked it roughly 75% of the time, even though the odds were identical. When both were sampled equally, choices split close to 50/50.`;
+  ['machine-a','machine-b'].forEach(id => {
+    document.getElementById(id).addEventListener('click', () => {
+      document.getElementById('machine-a').classList.toggle('chosen', id === 'machine-a');
+      document.getElementById('machine-b').classList.toggle('chosen', id === 'machine-b');
+      const picked = id === 'machine-a' ? 'Machine A — the one you saw more often' : 'Machine B — the one you saw less often';
+      reveal.innerHTML = `<b>You picked ${picked}.</b> ${text}`;
+      reveal.classList.add('show');
+    });
+  });
+}
+
+function buildAccuracyChart(){
+  const el = document.getElementById('accuracy-chart');
+  const rows = [
+    { label:'Seen often (70%)', value:80, trueVal:80, color:'var(--signal)', tip:'Estimated ~80% — right on target' },
+    { label:'Seen rarely (30%)', value:62, trueVal:80, color:'var(--synapse)', tip:'Estimated ~62% — underestimated by ~18 points' }
+  ];
+  el.innerHTML = rows.map(r => `
+    <div class="compare-card">
+      <div class="c-label">${r.label}</div>
+      <div class="c-num">~${r.value}<span style="font-size:18px">%</span></div>
+      <div class="c-track" data-tip="${r.tip}">
+        <div class="c-fill" style="width:${r.value}%; background:${r.color};"></div>
+        <div class="c-true" style="left:${r.trueVal}%"><div class="c-true-label">true rate</div></div>
+      </div>
+    </div>
+  `).join('');
+  el.querySelectorAll('.c-track').forEach(track => {
+    track.style.cursor = 'pointer';
+    track.addEventListener('mouseenter', e => showTip(e, track.dataset.tip));
+    track.addEventListener('mousemove', moveTip);
+    track.addEventListener('mouseleave', hideTip);
+  });
+}
+
+function buildReversalChart(){
+  const el = document.getElementById('reversal-chart');
+  const rows = [
+    { label:'Seen often (70%) — but bad (20% win rate)', value:37, color:'var(--signal)', tip:'Only ~37% still picked the frequent option once it was clearly bad' },
+    { label:'Seen equally often, both 20% win rate', value:52, color:'var(--synapse)', tip:'~52% picked the rarely-seen option — close to a coin flip' }
+  ];
+  el.innerHTML = rows.map(r => `
+    <div class="compare-card">
+      <div class="c-label">${r.label}</div>
+      <div class="c-num">~${r.value}<span style="font-size:18px">%</span></div>
+      <div class="c-track" data-tip="${r.tip}"><div class="c-fill" style="width:${r.value}%; background:${r.color};"></div></div>
+    </div>
+  `).join('');
+  el.querySelectorAll('.c-track').forEach(track => {
+    track.style.cursor = 'pointer';
+    track.addEventListener('mouseenter', e => showTip(e, track.dataset.tip));
+    track.addEventListener('mousemove', moveTip);
+    track.addEventListener('mouseleave', hideTip);
+  });
+}
+
+function setupSimulator(){
+  const TRUE_RATE = 0.65; // hidden true win rate, identical for both machines
+  let a = { plays:0, wins:0 };
+  let b = { plays:0, wins:0 };
+
+  function flip(){ return Math.random() < TRUE_RATE ? 1 : 0; }
+
+  function certainty(plays){
+    // playful, illustrative "confidence" curve — not a real statistical CI
+    return Math.min(100, Math.round(100 * (1 - 1/Math.sqrt(plays + 1))));
+  }
+
+  function render(){
+    const estA = a.plays ? Math.round(100 * a.wins / a.plays) : null;
+    const estB = b.plays ? Math.round(100 * b.wins / b.plays) : null;
+    document.getElementById('sim-record-a').textContent = `${a.plays} plays · ${a.wins} wins`;
+    document.getElementById('sim-record-b').textContent = `${b.plays} plays · ${b.wins} wins`;
+    document.getElementById('sim-estimate-a').textContent = estA === null ? '—' : estA + '%';
+    document.getElementById('sim-estimate-b').textContent = estB === null ? '—' : estB + '%';
+    document.getElementById('sim-fill-a').style.width = (estA || 0) + '%';
+    document.getElementById('sim-fill-b').style.width = (estB || 0) + '%';
+    document.getElementById('sim-cert-a').style.width = certainty(a.plays) + '%';
+    document.getElementById('sim-cert-b').style.width = certainty(b.plays) + '%';
+
+    const revealEl = document.getElementById('sim-reveal-text');
+    if (a.plays >= 60){
+      revealEl.textContent = `Psst — both machines are actually set to the same ${Math.round(TRUE_RATE*100)}% win rate. Notice how much more confident you are about Machine A?`;
+    } else if (a.plays > 0){
+      revealEl.textContent = `${a.plays + b.plays} rounds watched so far — keep going to see your confidence gap grow.`;
+    } else {
+      revealEl.textContent = '';
+    }
+  }
+
+  document.getElementById('sim-run').addEventListener('click', () => {
+    for (let i = 0; i < 7; i++){ a.plays++; a.wins += flip(); }
+    for (let i = 0; i < 3; i++){ b.plays++; b.wins += flip(); }
+    render();
+  });
+  document.getElementById('sim-reset-btn').addEventListener('click', () => {
+    a = { plays:0, wins:0 }; b = { plays:0, wins:0 };
+    render();
+  });
+  render();
+}
+
+function renderSpineMortality(){
+  // 30-day survival by study (Table 1), sorted ascending, % survived
+  const survivalByStudy = [
+    { name:"Stovell 2014", value:86.57 },
+    { name:"Shiban 2020", value:88.46 },
+    { name:"Vonck 2018", value:89.99 },
+    { name:"Sanusi 2024", value:95.51 },
+    { name:"Rychen 2019", value:97.10 },
+    { name:"Rajpal 2018", value:97.89 },
+    { name:"Yoshihara 2014", value:99.40 },
+    { name:"Oichi 2019", value:99.84 },
+    { name:"Kuo 2022", value:100 },
+    { name:"Kramer 1988", value:100 },
+    { name:"Mihailidis 2017", value:100 },
+    { name:"Wang 2015", value:100 }
+  ];
+
+  // Any-complication rate by study (Table 5), sorted ascending, %
+  const complicationsByStudy = [
+    { name:"Sanusi 2024", value:4.9 },
+    { name:"Kuo 2022", value:5.7 },
+    { name:"Vonck 2018", value:6.0 },
+    { name:"Oichi 2019", value:15.1 },
+    { name:"Wang 2015", value:15.4 },
+    { name:"Yoshihara 2014", value:16.3 },
+    { name:"Kramer 1988", value:18.2 },
+    { name:"Stovell 2014", value:24.6 },
+    { name:"Rychen 2019", value:47.8 },
+    { name:"Mihailidis 2017", value:63.6 }
+  ];
+
+  content.innerHTML = `
+    <div class="status">${paper.status}</div>
+    <h1>${paper.title}</h1>
+    <p class="paper-sub">Spine surgery gets riskier as we age — or does it? This review pooled data from
+      <b style="color:var(--text)">89,529 patients aged 80 and up</b> across 12 studies to find out what
+      actually happens after elective spine surgery in your 80s, 90s, and beyond.</p>
+
+    <div class="viz-section">
+      <h2>The headline number</h2>
+      <p class="lede">Across every study combined, short-term survival after elective spine surgery in patients 80+ was excellent.</p>
+      <div class="headline-stat">
+        <span class="big">98%</span>
+        <span class="big-label">survived the first 30 days after surgery (95% CI: 94–99%)</span>
+      </div>
+      <div id="pictogram" class="pictogram-grid"></div>
+      <div class="pictogram-legend">
+        <span><i style="background:var(--signal)"></i>Survived 30 days</span>
+        <span><i style="background:var(--synapse)"></i>Did not survive</span>
+      </div>
+      <p class="viz-note">Hover any dot. Each represents 1 out of every 100 patients, based on the pooled estimate across all 12 studies.</p>
+    </div>
+
+    <div class="viz-section">
+      <h2>But complications are common</h2>
+      <p class="lede">Surviving isn't the same as sailing through recovery. Roughly 1 in 6 patients experienced some kind of complication — though how often studies actually reported the details varied a lot.</p>
+      <div class="statcards">
+        <div class="statcard" data-tip="14,121 of 88,254 patients across 10 studies">
+          <div class="num">16<span>%</span></div>
+          <div class="lbl">Any complication</div>
+          <div class="track"><div class="fill" style="width:16%; background:var(--synapse);"></div></div>
+          <div class="sub">10 studies reported this</div>
+        </div>
+        <div class="statcard" data-tip="901 of 17,375 patients across 6 studies">
+          <div class="num">5<span>%</span></div>
+          <div class="lbl">Major complication</div>
+          <div class="track"><div class="fill" style="width:5%; background:var(--signal);"></div></div>
+          <div class="sub">6 studies reported this</div>
+        </div>
+        <div class="statcard" data-tip="1,699 of 17,327 patients across 4 studies">
+          <div class="num">10<span>%</span></div>
+          <div class="lbl">Minor complication</div>
+          <div class="track"><div class="fill" style="width:10%; background:rgba(237,234,227,0.5);"></div></div>
+          <div class="sub">4 studies reported this</div>
+        </div>
+      </div>
+      <p class="viz-note">"Major" means things like pneumonia, a heart attack, or a return to the ICU. "Minor" means things like a urinary tract infection or brief confusion. Hover a card for the raw numbers behind it — and note these three figures come from different, overlapping sets of studies, since fewer than half broke complications down by severity.</p>
+    </div>
+
+    <div class="viz-section">
+      <h2>Why the numbers swing so wildly</h2>
+      <p class="lede">One study reported a 4.9% complication rate. Another reported 63.6% — in the same age group, after the same kind of surgery. That spread is the real story here.</p>
+      <div class="studychart" id="complication-chart"></div>
+      <p class="viz-note">Dashed line marks the pooled average (16%). The swing reflects differences in patient health, how hospitals define and log a "complication," and how carefully each study tracked its patients — not necessarily how risky surgery actually is.</p>
+    </div>
+
+    <div class="viz-section">
+      <h2>30-day survival, study by study</h2>
+      <p class="lede">Even the lowest-surviving study still kept 86.6% of patients alive past 30 days.</p>
+      <div class="studychart" id="survival-chart"></div>
+      <p class="viz-note">Dashed line marks the pooled average (98%).</p>
+    </div>
+
+    <div class="viz-section">
+      <h2>So — is it safe?</h2>
+      <div class="takeaways">
+        <div class="takeaway"><span class="mark">→</span><p><b>Mostly, yes</b> — short-term survival is excellent, and age past 80 alone isn't a reason to rule out surgery.</p></div>
+        <div class="takeaway"><span class="mark">→</span><p><b>But plan for complications</b> — about 1 in 6 patients has one, so recovery isn't always smooth even when survival is.</p></div>
+        <div class="takeaway"><span class="mark">→</span><p><b>These are the healthiest 80-year-olds</b> — most patients in these studies were relatively fit (ASA I–III) going in, so real-world risk for frailer patients is likely higher than these numbers suggest.</p></div>
+        <div class="takeaway"><span class="mark">→</span><p><b>Frailty matters more than birthdays</b> — comorbidities and physical reserve predict complications better than chronological age does.</p></div>
+      </div>
+      <a class="source-link" href="https://journals.lww.com/spineopen/fulltext/2026/03010/early_postoperative_mortality_and_morbidity.5.aspx" target="_blank" rel="noopener">
+        Read the full paper in Spine Open →
+      </a>
+    </div>
+  `;
+
+  buildPictogram();
+  buildBarChart('complication-chart', complicationsByStudy, 16.00, '%');
+  buildBarChart('survival-chart', survivalByStudy, 98, '%');
+  setupStatcardTooltips();
+}
+
+function buildPictogram(){
+  const el = document.getElementById('pictogram');
+  let html = '';
+  for (let i = 1; i <= 100; i++){
+    const risk = i <= 2; // ~2 in 100 did not survive 30 days
+    html += `<div class="dot ${risk ? 'risk' : 'ok'}" data-tip="${risk ? 'Did not survive 30 days' : 'Survived 30 days'}"></div>`;
+  }
+  el.innerHTML = html;
+  el.querySelectorAll('.dot').forEach(dot => {
+    dot.addEventListener('mouseenter', e => showTip(e, dot.dataset.tip));
+    dot.addEventListener('mousemove', moveTip);
+    dot.addEventListener('mouseleave', hideTip);
+  });
+}
+
+function buildBarChart(containerId, data, avgValue, unit){
+  const el = document.getElementById(containerId);
+  const max = Math.max(...data.map(d => d.value), avgValue) * 1.08;
+  const frac = avgValue / max;
+  const avgLeft = `calc(var(--chart-label-w) + var(--chart-gap) + (100% - var(--chart-label-w) - var(--chart-val-w) - (2 * var(--chart-gap))) * ${frac})`;
+  let rows = data.map(d => {
+    const pct = (d.value / max) * 100;
+    return `
+      <div class="studychart-row">
+        <div class="studychart-name">${d.name}</div>
+        <div class="studychart-track-wrap">
+          <div class="studychart-track">
+            <div class="studychart-fill" style="width:${pct}%" data-tip="${d.name}: ${d.value}${unit}"></div>
+          </div>
+        </div>
+        <div class="studychart-val">${d.value}${unit}</div>
+      </div>
+    `;
+  }).join('');
+  el.innerHTML = `
+    <div style="position:relative;">
+      <div class="studychart-avg" style="left:${avgLeft}">
+        <div class="studychart-avg-label">avg</div>
+      </div>
+      ${rows}
+    </div>
+  `;
+  el.querySelectorAll('.studychart-fill').forEach(bar => {
+    bar.addEventListener('mouseenter', e => showTip(e, bar.dataset.tip));
+    bar.addEventListener('mousemove', moveTip);
+    bar.addEventListener('mouseleave', hideTip);
+  });
+}
+
+function setupStatcardTooltips(){
+  document.querySelectorAll('.statcard[data-tip]').forEach(card => {
+    card.addEventListener('mouseenter', e => showTip(e, card.dataset.tip));
+    card.addEventListener('mousemove', moveTip);
+    card.addEventListener('mouseleave', hideTip);
+  });
+}
+
+
+function addNotices(p){
+  const h = content.querySelector('h1');
+  if (h) h.insertAdjacentHTML('afterend', '<p class="notice-top">Plain-language summary, not the original paper. <a href="#source">Read the disclaimer and citation ↓</a></p>');
+  content.insertAdjacentHTML('beforeend', `<div class="viz-section" id="source"><h2>About this breakdown</h2>
+    <div class="notice"><b>Please note.</b> Complex medical and scientific language is difficult to translate into everyday words. This breakdown simplifies the research, so it may be less accurate than the original paper and can leave out caveats and detail. If you want to cite this work or rely on it, please read the full paper.</div>
+    <div class="notice"><b>Original paper</b><p>${p.citation || ''}</p>
+      <p class="rights">The paper is published by the journal, and the original article, figures, and tables belong to it. This page is an independent summary with its own wording and charts.</p>
+      <a class="source-link" href="${p.url}" target="_blank" rel="noopener">Read the full paper →</a>
+      <button class="sim-btn secondary" id="copy-cite">Copy citation</button></div></div>`);
+  const btn = document.getElementById('copy-cite');
+  btn.addEventListener('click', () => { navigator.clipboard && navigator.clipboard.writeText(p.citation || '').then(() => { btn.textContent = 'Copied'; setTimeout(() => btn.textContent = 'Copy citation', 1800); }); });
+}
+
+/* ============================================================
+   Breakdown: Mental health in degenerative cervical myelopathy
+   (all numbers are from the paper's abstract, text, Table 2, Fig. 6)
+   ============================================================ */
+function renderDcm(){
+  content.innerHTML = `
+    <div class="status">${paper.status}</div>
+    <h1>${paper.title}</h1>
+    <p class="paper-sub">Over time, wear and tear in the neck can squeeze the spinal cord, and surgery relieves the pressure. Doctors track numbness, grip, and walking. This review asked a quieter question: <b style="color:var(--text)">how are people doing mentally, and does anyone actually measure it?</b> It combined 44 studies covering 10,923 patients.</p>
+
+    <div class="viz-section">
+      <h2>Before surgery: starting below average</h2>
+      <p class="lede">Mental well-being scores before surgery sat below those of the general population. Drag the slider to see where scores land after surgery.</p>
+      <div class="curve-wrap"><svg id="dcm-curve" viewBox="0 0 600 210" role="img" aria-label="Two bell curves: general population and patients"></svg></div>
+      <div class="slider-row"><span>Before surgery</span><input type="range" id="dcm-slider" min="0" max="100" value="0" aria-label="Before to after surgery"><span>After surgery</span></div>
+      <div class="readout" id="dcm-readout"></div>
+      <p class="viz-note">Illustration only. The paper reports the starting gap (0.48 standard deviations) and the improvement after surgery (0.39) separately, and this picture combines the two. The curves are idealised bells, not real patient data.</p>
+    </div>
+
+    <div class="viz-section">
+      <h2>After surgery: a modest lift</h2>
+      <p class="lede">The summary score rose by an average of <b style="color:var(--text)">4.36 points</b> on a scale where the general population averages 50. About 4 points is considered the smallest change patients would notice, so the result lands right on the line. A separate mood-only questionnaire score uses its own scale, where the general population averages 74.7, and patients started below that too.</p>
+      <div class="range-box" id="range-box">
+        <div class="range-line"></div>
+        <div class="range-band ci show" id="band-ci"></div>
+        <div class="range-tick" id="tick-0"><span>no change</span></div>
+        <div class="range-tick mcid" id="tick-4"><span>4 = noticeable</span></div>
+        <div class="range-dot" id="dot-avg" data-tip="Average improvement: 4.36 points"></div>
+        <div class="range-scale"><span>0</span><span>2</span><span>4</span><span>6</span><span>8</span></div>
+      </div>
+      <p class="viz-note">The blue band is where the true average probably sits (2.4 to 6.4 points). Results varied a lot from study to study.</p>
+    </div>
+
+    <div class="viz-section">
+      <h2>The real story: mental health is barely measured</h2>
+      <div class="headline-stat"><span class="big">93%</span><span class="big-label">of studies used a general quality-of-life survey (SF-36 or SF-12) to capture mental health</span></div>
+      <p class="lede">Only 2 of 44 studies used a questionnaire built to detect depression or anxiety. Pick a measure to light up how many studies used it.</p>
+      <div class="toggle-row" id="measure-btns">
+        <button class="sim-btn secondary on" data-n="41">General quality-of-life score (41)</button>
+        <button class="sim-btn secondary" data-n="10">Mood subscale (10)</button>
+        <button class="sim-btn secondary" data-n="2">Depression or anxiety questionnaire (2)</button>
+      </div>
+      <div class="study-dots" id="study-dots"></div>
+      <p class="viz-note">Each dot stands for one of the 44 studies. Some studies used more than one type, so the counts overlap. The general survey asks about overall well-being and daily life, not specifically depression or anxiety.</p>
+    </div>
+
+    <div class="viz-section">
+      <h2>How sure can we be?</h2>
+      <p class="lede">Not very, and we say so in the paper. Every main result was rated <b style="color:var(--text)">very low certainty</b> on the standard GRADE scale. Hover a row for why.</p>
+      <div class="statcards" id="grade-cards"></div>
+      <p class="viz-note">Studies disagreed widely with each other, and 10 of the 44 had a high or serious risk of bias. Nearly all were observational, so the improvement can't be credited to surgery alone: people may also improve through natural recovery, adapting to their condition, or relief from pain.</p>
+    </div>
+
+    <div class="viz-section">
+      <h2>So what does it mean?</h2>
+      <div class="takeaways">
+        <div class="takeaway"><span class="mark">→</span><p><b>The mental side of this condition is real.</b> Before surgery, patients scored below population norms on well-being.</p></div>
+        <div class="takeaway"><span class="mark">→</span><p><b>Scores tend to improve after surgery, modestly.</b> About 4 points on average, right around the smallest change people notice.</p></div>
+        <div class="takeaway"><span class="mark">→</span><p><b>We still don't know about depression and anxiety.</b> Almost no study used tools made to measure them, so we call for validated questionnaires in future research.</p></div>
+        <div class="takeaway"><span class="mark">→</span><p><b>This is a research recommendation, not a screening rule.</b> We do not argue for routine screening of every patient on this evidence.</p></div>
+      </div>
+    </div>`;
+  setupDcm();
+}
+
+function setupDcm(){
+  /* bell curves */
+  const svg = document.getElementById('dcm-curve'), slider = document.getElementById('dcm-slider'), out = document.getElementById('dcm-readout');
+  const X = v => 300 + v*95, Y = (v, c) => 170 - 140*Math.exp(-((v-c)**2)/2);
+  const path = c => { let d=''; for (let v=-3; v<=3.001; v+=0.1) d += (d?'L':'M') + X(v).toFixed(1) + ' ' + Y(v,c).toFixed(1); return d; };
+  function drawCurves(){
+    const t = slider.value/100, c = -0.48 + t*0.39;
+    svg.innerHTML = `<line class="curve-axis" x1="15" y1="170" x2="585" y2="170"/>
+      <line x1="${X(0)}" y1="28" x2="${X(0)}" y2="170" stroke="var(--text-faint)" stroke-dasharray="4 4"/>
+      <path d="${path(0)}L${X(3)} 170L${X(-3)} 170Z" fill="rgba(237,234,227,0.07)" stroke="rgba(237,234,227,0.45)" stroke-width="1.5"/>
+      <path d="${path(c)}L${X(3)} 170L${X(-3)} 170Z" fill="rgba(124,140,255,0.28)" stroke="var(--synapse)" stroke-width="2"/>
+      <text class="curve-txt" x="${X(0)+8}" y="40">general population average</text>
+      <text class="curve-txt" x="15" y="192">lower well-being</text><text class="curve-txt" x="585" y="192" text-anchor="end">higher well-being</text>
+      <text x="${X(c)}" y="${Y(c,c)-8}" text-anchor="middle" fill="var(--synapse)" font-family="var(--mono)" font-size="12">patients</text>`;
+    out.innerHTML = t < 0.34 ? '<b>Before surgery:</b> patients sit about half a standard deviation below the population average (the paper reports -0.48).'
+      : t > 0.66 ? '<b>After surgery:</b> the group moves most of the way back toward typical scores, though the evidence is very low certainty and results varied a lot between studies.'
+      : '<b>Moving:</b> on average, scores rose by about 4 points on the 0 to 100 summary scale after surgery.';
+  }
+  slider.addEventListener('input', drawCurves); drawCurves();
+
+  /* range line (-4 .. 13 mapped to 0..100%) */
+  const pos = x => (x/8*100) + '%';
+  const band = (id, a, b) => { const e = document.getElementById(id); e.style.left = pos(a); e.style.width = ((b-a)/8*100) + '%'; };
+  band('band-ci', 2.38, 6.35);
+  document.getElementById('tick-0').style.left = pos(0); document.getElementById('tick-4').style.left = pos(4);
+  document.getElementById('dot-avg').style.left = pos(4.36);
+  const dot = document.getElementById('dot-avg');
+  dot.addEventListener('mouseenter', e => showTip(e, dot.dataset.tip)); dot.addEventListener('mousemove', moveTip); dot.addEventListener('mouseleave', hideTip);
+
+  /* 44-study dots */
+  const dots = document.getElementById('study-dots');
+  dots.innerHTML = '<i></i>'.repeat(44);
+  const light = n => dots.querySelectorAll('i').forEach((d, k) => d.classList.toggle('hl', k < n));
+  light(41);
+  document.querySelectorAll('#measure-btns button').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('#measure-btns button').forEach(x => x.classList.remove('on')); b.classList.add('on'); light(+b.dataset.n);
+  }));
+
+  /* certainty cards */
+  const rows = [
+    ['Starting score vs. population', 'Overall score', 'Studies disagreed widely and many had weaknesses'],
+    ['Starting score vs. population', 'Mood subscale', 'Only 6 studies, wide uncertainty, big disagreement'],
+    ['Change after surgery', 'Overall score', 'Studies disagreed widely and many had weaknesses'],
+    ['Change after surgery', 'Mood subscale', 'Only 6 studies, wide uncertainty, big disagreement']
+  ];
+  document.getElementById('grade-cards').innerHTML = rows.map(r => `<div class="statcard" data-tip="${r[2]}"><div class="lbl">${r[0]}</div><div class="num" style="font-size:20px;margin-top:6px">${r[1]}</div><div class="pips"><i class="on"></i><i></i><i></i><i></i></div><div class="sub">Certainty: very low</div></div>`).join('');
+  setupStatcardTooltips();
+}
+
+/* ---------- Shared tooltip ---------- */
+const tipEl = document.createElement('div');
+tipEl.id = 'viz-tooltip';
+document.body.appendChild(tipEl);
+function showTip(e, text){ tipEl.textContent = text; tipEl.classList.add('show'); moveTip(e); }
+function moveTip(e){ tipEl.style.left = e.clientX + 'px'; tipEl.style.top = e.clientY + 'px'; }
+function hideTip(){ tipEl.classList.remove('show'); }
+
+
+</script><div id="viz-tooltip"></div>
+<script src="brain.js"></script>
+
+
+
+</body></html>
