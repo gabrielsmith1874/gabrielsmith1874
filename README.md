@@ -6,7 +6,7 @@
 
 <br>
 
-Through **Grotto Solutions** I take on senior software development engagements: mobile, web and backend delivery for startups and established organizations, from first prototype to production. The projects below are independent work in computer vision and streaming.
+Through **Grotto Solutions** I take on senior software development engagements: mobile, web and backend delivery for startups and established organizations, from first prototype to production. The projects below are independent work in streaming, computer vision and games.
 
 ---
 
@@ -23,6 +23,8 @@ Through **Grotto Solutions** I take on senior software development engagements: 
 An Android sender, a Roku receiver, and **Stroku-Native**: a standalone Roku client for Stremio with link-code login, library sync, add-ons by manifest URL, direct playback and subtitles.
 
 Pure BrightScript on SceneGraph. No web view, no framework, designed for a slow box and an eight-button remote.
+
+Current code: [Stroku-Native-v2](../../../Stroku-Native-v2) (Roku client) and [Stroku-Server](../../../Stroku-Server) (Android streaming server).
 
 `BrightScript` · `SceneGraph` · `Kotlin` · `Node.js`
 
@@ -42,11 +44,24 @@ EfficientNet-UNet trained on a dataset with **0.45% positive pixels**. Tiling, l
 </td>
 </tr>
 <tr>
-<td colspan="2">
+<td width="50%" valign="top">
+
+#### [wandcrawl](../../../wandcrawl)
+
+**Room-based pixel-art dungeon crawler.**
+
+Build a wand, cast, and watch the room's materials burn, flood and boil around the result. Every sprite and sound is generated from code, and the simulation is fully deterministic.
+
+`C#` · `.NET` · `MonoGame`
+
+</td>
+<td width="50%" valign="top">
 
 #### [misc](../../../misc)
 
-Smaller experiments: roguelike prototypes, a voxel engine, earlier portfolio sites and one-off tools.
+**Smaller experiments.**
+
+Roguelike prototypes, a voxel engine, earlier portfolio sites and one-off tools.
 
 </td>
 </tr>
