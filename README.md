@@ -1,40 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Gabriel Smith: software developer at the Ontario Ministry of Health, founder of Grotto Solutions, CS + Statistics at UofT" src="assets/banner-light.svg" width="100%">
+  <img alt="Gabriel Smith, senior software developer and consultant. Ontario Ministry of Health; founder of Grotto Solutions; CS + Statistics at the University of Toronto" src="assets/banner-light.svg" width="100%">
 </picture>
 
 <br>
 
-I build software for the public sector, consult as a senior software developer through my own firm, and study CS + Stats at UofT. The repos here are what I build for fun.
-
-<br>
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**Ministry of Health**
-
-Software developer for the Province of Ontario.
-
-</td>
-<td width="33%" valign="top">
-
-**Grotto Solutions**
-
-Founder and senior software developer consultant. Mobile, web and backend delivery for startups and established organizations, from first prototype to production.
-
-</td>
-<td width="33%" valign="top">
-
-**University of Toronto**
-
-Computer Science + Statistics.
-
-</td>
-</tr>
-</table>
+Through **Grotto Solutions** I take on senior software development engagements: mobile, web and backend delivery for startups and established organizations, from first prototype to production. The projects below are independent work in computer vision and streaming.
 
 ---
 
@@ -69,24 +41,25 @@ EfficientNet-UNet trained on a dataset with **0.45% positive pixels**. Tiling, l
 
 </td>
 </tr>
-</table>
+<tr>
+<td colspan="2">
 
-<sub>Smaller experiments (roguelikes, a voxel engine, old portfolio sites) live in [**misc**](../../../misc).</sub>
+#### [misc](../../../misc)
+
+Smaller experiments: roguelike prototypes, a voxel engine, earlier portfolio sites and one-off tools.
+
+</td>
+</tr>
+</table>
 
 ---
 
 ### Toolbox
 
-<table>
-<tr><td><b>Languages</b></td><td>Python · TypeScript · C# · Kotlin · Java · C++</td></tr>
-<tr><td><b>ML / CV</b></td><td>PyTorch · NumPy · ONNX Runtime · TensorRT</td></tr>
-<tr><td><b>Platforms</b></td><td>Android · iOS · Roku · .NET · Node.js · Godot</td></tr>
-</table>
+**Languages** &nbsp; Python · TypeScript · C# · Kotlin · Java · C++<br>
+**ML / CV** &nbsp; PyTorch · NumPy · ONNX Runtime · TensorRT<br>
+**Platforms** &nbsp; Android · iOS · Roku · .NET · Node.js · Godot
 
-<br>
+---
 
-<p align="center">
-  <sub>Mississauga, ON &nbsp;·&nbsp; <a href="mailto:gabrielsmith1874@gmail.com">gabrielsmith1874@gmail.com</a></sub>
-  <br>
-  <sub>Personal projects only. Nothing here is connected to the Ministry of Health.</sub>
-</p>
+<sub><a href="mailto:gabrielsmith1874@gmail.com">gabrielsmith1874@gmail.com</a> &nbsp;·&nbsp; Personal projects only; nothing here is connected to the Ministry of Health.</sub>
