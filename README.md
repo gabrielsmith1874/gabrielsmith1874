@@ -1,73 +1,92 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Gabriel Smith, Software Developer at the Ontario Ministry of Health, CS + Statistics at UofT" src="assets/banner-light.svg" width="100%">
+  <img alt="Gabriel Smith: software developer at the Ontario Ministry of Health, founder of Grotto Solutions, CS + Statistics at UofT" src="assets/banner-light.svg" width="100%">
 </picture>
 
 <br>
 
-Software developer at Ontario's Ministry of Health, and a CS + Stats student at UofT. The stuff below is what I work on outside of both.
+I build software for the public sector by day, ship products for startups through my own consultancy, and study CS + Stats at UofT. The repos here are what I build for fun.
 
 <br>
 
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**🏛️ Ministry of Health**
+
+Software developer for the Province of Ontario.
+
+</td>
+<td width="33%" valign="top">
+
+**⛰️ Grotto Solutions**
+
+Founded and run an independent software consultancy. Mobile, web and backend work for early-stage startups, from first prototype to store launch.
+
+</td>
+<td width="33%" valign="top">
+
+**🎓 University of Toronto**
+
+Computer Science + Statistics.
+
+</td>
+</tr>
+</table>
+
 ---
 
-### Projects
+### Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### [Stroku](../../../Stroku)
+#### 📺 [Stroku](../../../Stroku) &nbsp;<img src="https://img.shields.io/github/stars/gabrielsmith1874/Stroku?style=flat-square&label=%E2%98%85&color=E8A33D" alt="stars" valign="middle">
 
 **Streaming between Android and Roku.**
 
-Three parts: **StreamBridge** (Android sender), **StreamCast-Receiver** (Roku receiver), and **Stroku-Native**, a standalone Roku client for Stremio with link-code login, library sync, seasons and episodes, add-ons you point at yourself via manifest URL, direct HTTP(S) playback, and subtitle tracks.
+An Android sender, a Roku receiver, and **Stroku-Native**: a standalone Roku client for Stremio with link-code login, library sync, add-ons by manifest URL, direct playback and subtitles.
 
-Stroku-Native is BrightScript on Roku's SceneGraph runtime. No web view, no framework. A Roku box is slow, the remote has eight buttons, and you're sitting across the room from it, so most of the UI decisions come straight out of that.
+Pure BrightScript on SceneGraph. No web view, no framework, designed for a slow box and an eight-button remote.
 
 `BrightScript` · `SceneGraph` · `Kotlin` · `Node.js`
 
 </td>
 <td width="50%" valign="top">
 
-#### [RivalsOWSegmentation](../../../RivalsOWSegmentation)
+#### 🎯 [RivalsOWSegmentation](../../../RivalsOWSegmentation)
 
 **Binary segmentation, start to finish.**
 
-EfficientNet-UNet, trained on a dataset that's about **0.45% positive pixels**, using Dice/BCE and focal losses to deal with the imbalance. Covers the whole loop: tiling and preprocessing, hyperparameter sweeps with a leaderboard, PyTorch to ONNX to TensorRT export, then inference that auto-labels new images so I only have to fix the bad ones by hand.
+EfficientNet-UNet trained on a dataset with **0.45% positive pixels**. Tiling, loss tuning for heavy imbalance, sweeps with a leaderboard, then PyTorch → ONNX → TensorRT and auto-labelling of new data.
 
-**~0.91 Dice** on the B5 backbone. Lite0 does a 384x384 tile in **~5 ms**, which is what I actually wanted.
+**~0.91 Dice** on B5 &nbsp;·&nbsp; **~5 ms** per 384×384 tile on Lite0.
 
-`PyTorch` · `segmentation-models-pytorch` · `timm` · `ONNX` · `TensorRT`
+`PyTorch` · `timm` · `ONNX` · `TensorRT`
 
 </td>
 </tr>
 </table>
 
-<br>
+<sub>Smaller experiments (roguelikes, a voxel engine, old portfolio sites) live in [**misc**](../../../misc).</sub>
 
 ---
 
-### Everything else
-
-[**misc**](../../../misc) is where the small stuff lives: half-finished roguelikes, a voxel thing, old portfolio sites, random tools. Not maintained, mostly not finished. Up there in case any of it is useful.
-
-<br>
-
-### Stuff I use
+### Toolbox
 
 <table>
-<tr><td><b>Most</b></td><td>Python · TypeScript · C# · Kotlin</td></tr>
+<tr><td><b>Languages</b></td><td>Python · TypeScript · C# · Kotlin · Java · C++</td></tr>
 <tr><td><b>ML / CV</b></td><td>PyTorch · NumPy · ONNX Runtime · TensorRT</td></tr>
-<tr><td><b>Platforms</b></td><td>Roku / BrightScript · Android · .NET · Node.js</td></tr>
-<tr><td><b>Occasionally</b></td><td>Java · GDScript · C++</td></tr>
+<tr><td><b>Platforms</b></td><td>Android · iOS · Roku · .NET · Node.js · Godot</td></tr>
 </table>
 
 <br>
 
----
-
-<sub>Mississauga, ON &nbsp;·&nbsp; [gabrielsmith1874@gmail.com](mailto:gabrielsmith1874@gmail.com)</sub>
-
-<sub>Anything here is my own and isn't connected to the Ministry of Health.</sub>
+<p align="center">
+  <sub>📍 Mississauga, ON &nbsp;·&nbsp; ✉️ <a href="mailto:gabrielsmith1874@gmail.com">gabrielsmith1874@gmail.com</a></sub>
+  <br>
+  <sub>Personal projects only. Nothing here is connected to the Ministry of Health.</sub>
+</p>
