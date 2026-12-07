@@ -6,7 +6,7 @@
 
 <br>
 
-I build software for the public sector by day, ship products for startups through my own consultancy, and study CS + Stats at UofT. The repos here are what I build for fun.
+I build software for the public sector, consult as a senior software developer through my own firm, and study CS + Stats at UofT. The repos here are what I build for fun.
 
 <br>
 
@@ -23,7 +23,7 @@ Software developer for the Province of Ontario.
 
 **⛰️ Grotto Solutions**
 
-Founded and run an independent software consultancy. Mobile, web and backend work for early-stage startups, from first prototype to store launch.
+Founder and senior software developer consultant. Mobile, web and backend delivery for startups and established organizations, from first prototype to production.
 
 </td>
 <td width="33%" valign="top">
