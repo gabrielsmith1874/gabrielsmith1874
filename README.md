@@ -6,7 +6,7 @@
 
 <br>
 
-I build software for the public sector by day, ship products for startups through my own consultancy, and study CS + Stats at UofT. The repos here are what I build for fun.
+I build software for the public sector, consult as a senior software developer through my own firm, and study CS + Stats at UofT. The repos here are what I build for fun.
 
 <br>
 
@@ -14,21 +14,21 @@ I build software for the public sector by day, ship products for startups throug
 <tr>
 <td width="33%" valign="top">
 
-**🏛️ Ministry of Health**
+**Ministry of Health**
 
 Software developer for the Province of Ontario.
 
 </td>
 <td width="33%" valign="top">
 
-**⛰️ Grotto Solutions**
+**Grotto Solutions**
 
-Founded and run an independent software consultancy. Mobile, web and backend work for early-stage startups, from first prototype to store launch.
+Founder and senior software developer consultant. Mobile, web and backend delivery for startups and established organizations, from first prototype to production.
 
 </td>
 <td width="33%" valign="top">
 
-**🎓 University of Toronto**
+**University of Toronto**
 
 Computer Science + Statistics.
 
@@ -44,7 +44,7 @@ Computer Science + Statistics.
 <tr>
 <td width="50%" valign="top">
 
-#### 📺 [Stroku](../../../Stroku) &nbsp;<img src="https://img.shields.io/github/stars/gabrielsmith1874/Stroku?style=flat-square&label=%E2%98%85&color=E8A33D" alt="stars" valign="middle">
+#### [Stroku](../../../Stroku)
 
 **Streaming between Android and Roku.**
 
@@ -57,7 +57,7 @@ Pure BrightScript on SceneGraph. No web view, no framework, designed for a slow 
 </td>
 <td width="50%" valign="top">
 
-#### 🎯 [RivalsOWSegmentation](../../../RivalsOWSegmentation)
+#### [RivalsOWSegmentation](../../../RivalsOWSegmentation)
 
 **Binary segmentation, start to finish.**
 
@@ -86,7 +86,7 @@ EfficientNet-UNet trained on a dataset with **0.45% positive pixels**. Tiling, l
 <br>
 
 <p align="center">
-  <sub>📍 Mississauga, ON &nbsp;·&nbsp; ✉️ <a href="mailto:gabrielsmith1874@gmail.com">gabrielsmith1874@gmail.com</a></sub>
+  <sub>Mississauga, ON &nbsp;·&nbsp; <a href="mailto:gabrielsmith1874@gmail.com">gabrielsmith1874@gmail.com</a></sub>
   <br>
   <sub>Personal projects only. Nothing here is connected to the Ministry of Health.</sub>
 </p>

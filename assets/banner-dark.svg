@@ -39,7 +39,7 @@
   <rect x="626" y="0" width="150" height="340" fill="url(#fade)"/>
 
   <g font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
-    <text x="64" y="88" font-size="15" font-weight="600" letter-spacing="4.5" fill="#E8A33D">SOFTWARE DEVELOPER</text>
+    <text x="64" y="88" font-size="15" font-weight="600" letter-spacing="4.5" fill="#E8A33D">SENIOR SOFTWARE DEVELOPER · CONSULTANT</text>
     <text x="64" y="168" font-size="76" font-weight="700" letter-spacing="-2.5" fill="#f0f6fc">Gabriel Smith</text>
     <rect x="66" y="188" width="380" height="6" rx="3" fill="url(#rule)"/>
     <text x="64" y="238" font-size="22" font-weight="400" fill="#c9d1d9">Developer, <tspan font-weight="600" fill="#f0f6fc">Ontario Ministry of Health</tspan>.</text>
